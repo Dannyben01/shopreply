@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShopReply — WhatsApp Sales Replies for Nigerian Sellers</title>
+<meta name="description" content="Turn 'How much? Do you deliver?' into instant, correct WhatsApp replies from your own catalogue. Built for Nigerian Instagram & WhatsApp sellers.">
+<style>
+:root{--bg:#07130f;--card:#0e2119;--card2:#122a20;--ink:#eafff3;--mut:#9fc7b2;--acc:#25d366;--acc2:#ffd166;--line:#1e4634;--bad:#ff7b72}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14532d55,transparent),var(--bg);color:var(--ink)}
+a{color:var(--acc)}header{max-width:1180px;margin:auto;padding:22px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;font-size:24px}.logo span{color:var(--acc)}.pill{border:1px solid var(--line);padding:7px 12px;border-radius:999px;color:var(--mut);font-size:13px}
+.hero{max-width:1180px;margin:auto;padding:34px 22px 10px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px}
+h1{font-size:clamp(38px,6vw,68px);line-height:.98;margin:8px 0}h1 em{color:var(--acc);font-style:normal}
+.sub{color:var(--mut);font-size:19px;line-height:1.55}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+button,.btn{background:var(--acc);color:#04240f;border:0;padding:13px 18px;border-radius:12px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+button.secondary,.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.stat b{font-size:24px;display:block}.stat span{color:var(--mut);font-size:13px}
+.phone{background:#0b141a;border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:0 30px 80px #0008}
+.chat{display:flex;flex-direction:column;gap:10px}.bubble{max-width:86%;padding:11px 13px;border-radius:16px;line-height:1.45;font-size:15px}
+.in{background:#1f2c34;align-self:flex-start;border-bottom-left-radius:4px}.out{background:#005c4b;align-self:flex-end;border-bottom-right-radius:4px}
+main{max-width:1180px;margin:auto;padding:22px}.grid{display:grid;grid-template-columns:380px 1fr;gap:18px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:18px}
+h2{margin:0 0 6px}h3{margin:18px 0 8px}.mut{color:var(--mut)}label{font-size:13px;color:var(--mut);display:block;margin:12px 0 5px}
+input,select,textarea{width:100%;background:#07130f;color:var(--ink);border:1px solid var(--line);border-radius:11px;padding:11px;font:inherit}
+textarea{min-height:86px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
+.badge{display:inline-block;padding:3px 8px;border-radius:999px;background:#14532d;color:#bbf7d0;font-size:12px}.badge.out{background:#4c1d1d;color:#fecaca}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.small{font-size:13px}.reply{background:#07130f;border:1px solid var(--line);border-radius:14px;padding:15px;white-space:pre-wrap;line-height:1.55}
+.alert{border-left:4px solid var(--acc2);background:#2a2110;padding:12px;border-radius:10px}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.price{font-size:34px;font-weight:900}.price span{font-size:14px;color:var(--mut)}
+ul{line-height:1.7;color:var(--mut)}footer{max-width:1180px;margin:auto;padding:30px 22px;color:var(--mut)}
+@media(max-width:860px){.hero,.grid,.pricing{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}}
+</style></head><body>
+<header><div class="logo">Shop<span>Reply</span></div><div class="pill">For Nigerian WhatsApp & Instagram sellers</div></header>
+<section class="hero"><div>
+<div class="pill">Stop losing sales to slow replies</div>
+<h1>“How much?”<br>Answered in <em>seconds.</em></h1>
+<p class="sub">Paste a customer message. ShopReply checks <b>your</b> catalogue, stock and delivery fees, then writes a correct WhatsApp reply you can send — it never invents a price.</p>
+<div class="cta"><a class="btn" href="#app">Try the live demo ↓</a><a class="btn secondary" href="#pricing">See pricing</a></div>
+<div class="stats"><div class="stat"><b>₦0</b><span>to test the demo</span></div><div class="stat"><b>10 min</b><span>catalogue setup</span></div><div class="stat"><b>24/7</b><span>reply drafts ready</span></div></div>
+<p class="mut small">Honest note: this open-source MVP drafts replies for you to approve/send. Full auto-send via official WhatsApp Business API is the paid setup step — no unofficial automation, no ban risk.</p>
+</div>
+<div class="phone"><div class="chat">
+<div class="bubble in">Hi, how much is the blue gown? Do you deliver to Port Harcourt?</div>
+<div class="bubble out">Hello Adaeze 👋 Yes, the Blue Ankara Gown (M) is available — ₦18,500.<br>Delivery to Port Harcourt is ₦3,500, total ₦22,000.<br>Should I reserve one for you?</div>
+<div class="bubble in">Last price abeg 🙏</div>
+<div class="bubble out">I understand 😊 Best I can do today is ₦17,500 for the gown. With delivery, total ₦21,000. Offer holds till 8pm — make I keep am for you?</div>
+</div></div></section>
+
+<main id="app"><div class="grid">
+<div>
+<section class="card"><h2>1. Your shop</h2><p class="mut">Saved in this browser. Edit freely.</p>
+<label>Shop name</label><input id="shop" value="Adaeze Styles">
+<label>Owner name (for handoff alerts)</label><input id="owner" value="Adaeze">
+<label>Tone</label><select id="tone"><option value="friendly">Friendly</option><option value="pidgin">Friendly + light Pidgin</option><option value="formal">Formal</option></select>
+<label>Payment details to include when ready</label><input id="pay" value="Bank transfer — details sent after confirmation">
+<button class="secondary" onclick="saveAll()" style="margin-top:14px;width:100%">Save shop</button></section>
+
+<section class="card"><h2>2. Catalogue</h2><div id="catalog"></div>
+<h3>Add item</h3><div class="row"><input id="nName" placeholder="Item name"><input id="nPrice" type="number" placeholder="Price ₦"></div>
+<div class="row"><input id="nStock" type="number" placeholder="Stock"><input id="nKeys" placeholder="Keywords: gown, dress, blue"></div>
+<button onclick="addItem()" style="margin-top:12px;width:100%">+ Add item</button>
+<p class="mut small">Guardrail: out-of-stock is said plainly. Unknown item = ask + handoff, never guess.</p></section>
+
+<section class="card"><h2>Delivery fees</h2><div id="zones"></div>
+<div class="row"><input id="zCity" placeholder="City"><input id="zFee" type="number" placeholder="Fee ₦"></div>
+<button class="secondary" onclick="addZone()" style="margin-top:12px;width:100%">+ Add city</button></section>
+</div>
+
+<div>
+<section class="card"><h2>3. Paste customer message</h2>
+<div class="row"><input id="cust" placeholder="Customer name (optional)" value="Chidi">
+<select id="demo"><option value="">Try a demo message…</option>
+<option>Hi, how much is the blue gown? Do you deliver to Port Harcourt?</option>
+<option>Is the red heels still available? Last price?</option>
+<option>I want to order 2 white sneakers, deliver to Lagos</option>
+<option>I paid yesterday but nobody replied, this is bad</option>
+<option>Do you sell iPhone 15?</option>
+<option>Good evening, where is your shop and when do you close?</option></select></div>
+<label>Message</label><textarea id="msg">Hi, how much is the blue gown? Do you deliver to Port Harcourt?</textarea>
+<button onclick="generate()" style="width:100%;margin-top:12px">Generate reply</button>
+<div id="result" style="margin-top:16px"></div></section>
+
+<section class="card"><h2>Reply templates that sell</h2><div id="templates"></div></section>
+
+<section class="card"><h2>ROI calculator</h2><p class="mut">If faster replies save even a few sales…</p>
+<div class="row"><div><label>Messages / day</label><input id="roiMsg" type="number" value="40"></div>
+<div><label>Avg order ₦</label><input id="roiOrder" type="number" value="15000"></div>
+<div><label>Extra sales saved / week</label><input id="roiSales" type="number" value="3"></div></div>
+<button class="secondary" onclick="roi()" style="margin-top:12px">Calculate</button><div id="roiOut" style="margin-top:12px"></div></section>
+</div></div>
+
+<section class="card" id="pricing"><h2>Pricing — naira, no dollar wahala</h2>
+<p class="mut">Competitors charge $55–$99/month (₦78k+). ShopReply is built for small sellers.</p>
+<div class="pricing">
+<div class="card"><h3>Starter</h3><div class="price">₦9,900<span>/month</span></div><ul><li>Reply generator</li><li>50 catalogue items</li><li>Delivery calculator</li><li>Templates</li></ul></div>
+<div class="card" style="outline:2px solid var(--acc)"><span class="badge">Most popular</span><h3>Growth</h3><div class="price">₦24,900<span>/month</span></div><ul><li>Everything in Starter</li><li>Unlimited items</li><li>Order summaries + handoff alerts</li><li>Setup done for you</li></ul></div>
+<div class="card"><h3>Auto-Send Setup</h3><div class="price">₦149,000<span> one-time</span></div><ul><li>Official WhatsApp Business API</li><li>Auto-replies 24/7</li><li>Meta fees at cost (~₦9/service msg after 1,000 free)</li><li>Training included</li></ul></div>
+</div><p class="mut small">Founding offer: first 10 sellers — setup free on Growth, cancel anytime. Payment via bank transfer / Paystack link (added at launch).</p></section>
+
+<section class="card"><h2>FAQ</h2>
+<p><b>Will it invent prices?</b><br><span class="mut">No. It only uses your catalogue. Unknown = it asks and alerts you.</span></p>
+<p><b>Will my number get banned?</b><br><span class="mut">This MVP only drafts. Auto-send uses Meta's official WhatsApp Business Platform only.</span></p>
+<p><b>I sell food / hair / gadgets, not fashion?</b><br><span class="mut">Change the catalogue — same engine works.</span></p></section>
+</main>
+<footer>ShopReply — open source (MIT). Demo data is fictional; your catalogue stays in your browser. <span id="yr"></span></footer>
+
+<script src="src/core.js"></script>
+<script>
+const fmt=ShopReplyCore.fmt;
+let items=JSON.parse(localStorage.getItem('sr_items')||'null')||[
+{name:'Blue Ankara Gown',price:18500,stock:6,keys:'blue gown dress ankara'},
+{name:'Red Heels',price:22000,stock:0,keys:'red heels shoe sandals'},
+{name:'White Sneakers',price:35000,stock:12,keys:'white sneakers shoe trainers'},
+{name:'Human Hair Wig 18 inch',price:85000,stock:3,keys:'wig hair human'}];
+let zones=JSON.parse(localStorage.getItem('sr_zones')||'null')||[{city:'Lagos',fee:2500},{city:'Port Harcourt',fee:3500},{city:'Abuja',fee:4000},{city:'Uyo',fee:2000}];
+function saveAll(){localStorage.setItem('sr_items',JSON.stringify(items));localStorage.setItem('sr_zones',JSON.stringify(zones));render();alert('Saved ✓')}
+function render(){
+document.getElementById('catalog').innerHTML='<table><tr><th>Item</th><th>Price</th><th>Stock</th><th></th></tr>'+items.map((i,x)=>`<tr><td>${i.name}</td><td>${fmt(i.price)}</td><td><span class="badge ${i.stock?'':'out'}">${i.stock?i.stock+' left':'Out of stock'}</span></td><td><button class="secondary" onclick="items.splice(${x},1);saveAll()">×</button></td></tr>`).join('')+'</table>';
+document.getElementById('zones').innerHTML='<table>'+zones.map((z,x)=>`<tr><td>${z.city}</td><td>${fmt(z.fee)}</td><td><button class="secondary" onclick="zones.splice(${x},1);saveAll()">×</button></td></tr>`).join('')+'</table>';
+}
+function addItem(){const n=nName.value.trim(),p=+nPrice.value;if(!n||!p)return alert('Enter item + price');items.push({name:n,price:p,stock:+nStock.value||0,keys:(nKeys.value||n).toLowerCase()});saveAll()}
+function addZone(){if(!zCity.value||!zFee.value)return;zones.push({city:zCity.value.trim(),fee:+zFee.value});saveAll()}
+demo.onchange=()=>{if(demo.value)msg.value=demo.value};
+function matchItem(t){return ShopReplyCore.matchItem(t,items)}
+function generate(){
+const t=msg.value.toLowerCase(),name=cust.value.trim()||'there',shopName=shop.value,toneV=tone.value;
+const item=matchItem(t),zone=ShopReplyCore.findZone(t,zones);
+const qty=(t.match(/\b(\d+)\s*(x|pieces?|pairs?)?\b/)||[])[1]?parseInt(t.match(/\b(\d+)\b/)[1]):1;
+const greet=toneV==='formal'?`Good day ${name}, thank you for contacting ${shopName}.`:`Hello ${name} 👋 Thanks for messaging ${shopName}.`;
+let reply='',alertBox='',intent='general';
+const handoff=(why)=>{alertBox=`<div class="alert"><b>🔔 Owner alert for ${owner.value}:</b> ${why}<br>Customer: ${name} — “${msg.value}”</div>`};
+if(/paid|refund|scam|bad|angry|complain|not received/.test(t)){intent='complaint / money';reply=`${greet}\nI'm really sorry about this 🙏 Please send your payment receipt / order details here, and ${owner.value} will personally sort it out for you today.`;handoff('Money/complaint message — reply personally, do not auto-handle.')}
+else if(!item&&/where|location|close|open|hours/.test(t)){intent='hours/location';reply=`${greet}\nWe're open Mon–Sat, 8am–8pm. Send us what you're looking for and we'll confirm price + delivery right away.`}
+else if(!item){intent='unknown item';reply=`${greet}\nPlease send a photo or the exact name of the item you want, and I'll confirm price and availability for you right away.`;handoff('Customer asked about an item not in catalogue — add it if you sell it.')}
+else if(item.stock===0){intent='out of stock';const alt=items.find(i=>i.stock>0);reply=`${greet}\nSorry, ${item.name} is currently out of stock 🙏${alt?`\nWe do have ${alt.name} available at ${fmt(alt.price)}. Want me to send details?`:''}\nI can also message you when ${item.name} is back — should I add you to the restock list?`}
+else{
+const sub=item.price*Math.min(qty,10),fee=zone?zone.fee:null,total=fee!==null?sub+fee:null;
+if(/last price|discount|reduce|abeg|best price/.test(t)){intent='negotiation';const best=ShopReplyCore.bestPrice(item.price);reply=`${greet}\n${item.name} is ${fmt(item.price)} and available (${item.stock} left).\nBest I can do today is ${fmt(best)}${fee!==null?`. With delivery to ${zone.city} (${fmt(fee)}), total is ${fmt(best+fee)}`:''}.\nThis holds till 8pm — should I reserve one for you?`}
+else if(/order|buy|i want|take it|reserve/.test(t)){intent='ready to buy';reply=`${greet}\nPerfect ✅ Order summary:\n• ${qty} × ${item.name} — ${fmt(sub)}${fee!==null?`\n• Delivery to ${zone.city} — ${fmt(fee)}\n• Total — ${fmt(total)}`:'\n• Delivery: tell me your city and I\'ll add the fee'}\nPayment: ${pay.value}.\nPlease confirm your full name, phone and delivery address, and we'll process it immediately.`;handoff(`Ready-to-buy lead: ${qty} × ${item.name}${total?', total '+fmt(total):''}. Follow up fast.`)}
+else{intent='price / availability';reply=`${greet}\nYes, ${item.name} is available — ${fmt(item.price)} (${item.stock} left).${fee!==null?`\nDelivery to ${zone.city} is ${fmt(fee)}, total ${fmt(total)}.`:'\nTell me your city and I\'ll confirm delivery fee.'}\nShould I reserve one for you?`}
+}
+if(toneV==='pidgin')reply+='\nNo wahala, we go sort am for you 😊';
+result.innerHTML=`<p><span class="badge">Intent: ${intent}</span> ${item?`<span class="badge">Matched: ${item.name}</span>`:''}</p><div class="reply" id="replyText">${reply}</div>
+<div class="row" style="margin-top:10px"><button onclick="navigator.clipboard.writeText(document.getElementById('replyText').innerText);this.innerText='Copied ✓'">Copy reply</button>
+<a class="btn secondary" target="_blank" href="https://wa.me/?text=${encodeURIComponent(reply)}">Open in WhatsApp</a></div>${alertBox}`;
+}
+const templates=[['Price reply','Hello [name] 👋 [item] is ₦[price] and available. Delivery to [city] is ₦[fee], total ₦[total]. Should I reserve one?'],
+['Last price','Best I can do today is ₦[best]. This holds till 8pm — make I keep am for you?'],
+['Out of stock','Sorry, [item] is out of stock 🙏 Want me to message you when it\'s back?'],
+['Order confirm','Perfect ✅ [qty] × [item] = ₦[total] with delivery. Please confirm name, phone, address.'],
+['Follow-up (next day)','Hello [name], still interested in [item]? We have [stock] left and I can reserve yours today.']];
+templatesEl=document.getElementById('templates');templatesEl.innerHTML=templates.map(t=>`<p><b>${t[0]}</b><br><span class="mut">${t[1]}</span></p>`).join('');
+function roi(){const m=+roiMsg.value,o=+roiOrder.value,s=+roiSales.value;roiOut.innerHTML=`<div class="alert">Saving <b>${s} sales/week</b> at ${fmt(o)} = <b>${fmt(s*o*4.33)}/month</b> extra revenue.<br>Growth plan ₦24,900 pays for itself if it saves just <b>${Math.max(1,Math.ceil(24900/o))} sale(s) a month</b>. You handle ~${m*30} messages/month — even 2 minutes saved each = ${(m*30*2/60).toFixed(0)} hours back.</div>`}
+yr.textContent='© '+new Date().getFullYear();render();generate();roi();
+</script></body></html>
