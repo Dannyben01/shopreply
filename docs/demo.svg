@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ShopReply demo chat">
+  <rect width="1200" height="630" fill="#07130f"/>
+  <text x="70" y="110" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#eafff3">Shop<tspan fill="#25d366">Reply</tspan></text>
+  <text x="70" y="165" font-family="Arial, sans-serif" font-size="28" fill="#9fc7b2">WhatsApp sales replies from your own catalogue.</text>
+  <text x="70" y="210" font-family="Arial, sans-serif" font-size="28" fill="#9fc7b2">Never invents a price.</text>
+  <rect x="620" y="70" width="500" height="490" rx="36" fill="#0b141a" stroke="#1e4634"/>
+  <rect x="650" y="110" width="380" height="92" rx="18" fill="#1f2c34"/>
+  <text x="675" y="148" font-family="Arial, sans-serif" font-size="24" fill="#eafff3">Hi, how much is the blue gown?</text>
+  <text x="675" y="182" font-family="Arial, sans-serif" font-size="24" fill="#eafff3">Do you deliver to Port Harcourt?</text>
+  <rect x="700" y="230" width="390" height="150" rx="18" fill="#005c4b"/>
+  <text x="725" y="270" font-family="Arial, sans-serif" font-size="24" fill="#eafff3">Yes, Blue Ankara Gown is</text>
+  <text x="725" y="305" font-family="Arial, sans-serif" font-size="24" fill="#eafff3">available — ₦18,500.</text>
+  <text x="725" y="340" font-family="Arial, sans-serif" font-size="24" fill="#eafff3">Delivery ₦3,500. Total ₦22,000.</text>
+  <rect x="650" y="410" width="230" height="62" rx="18" fill="#1f2c34"/>
+  <text x="675" y="450" font-family="Arial, sans-serif" font-size="24" fill="#eafff3">Last price abeg</text>
+  <rect x="760" y="492" width="330" height="52" rx="16" fill="#005c4b"/>
+  <text x="785" y="527" font-family="Arial, sans-serif" font-size="22" fill="#eafff3">Best today: ₦17,600</text>
+</svg>
